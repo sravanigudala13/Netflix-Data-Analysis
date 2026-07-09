@@ -1,0 +1,20 @@
+# Programming Language
+SQL
+
+# Database
+Microsoft SQL Server
+
+# Data Visualization
+Power BI Desktop
+
+# Spreadsheet
+Microsoft Excel
+
+# Query Language
+DAX
+
+# Data Transformation
+Power Query
+
+# Dataset
+Netflix Titles Dataset (CSV)
